@@ -1,0 +1,57 @@
+#include <stdio.h>
+#include <math.h>
+
+int main()
+{
+    float p, r, t, amount, ci;
+    printf("Enter Principal, Rate and Time:");
+    scanf("%f %f %f", &p, &r, &t);
+    amount = p * pow((1 + r / 100), t);
+    ci = amount - p;
+    printf("Compound Interest = %.2f\n", ci);
+    printf("Amount = %.2f\n", amount);
+    return 0;
+}
+```[span_4](start_span)[span_4](end_span)
+
+---
+
+### iii) Area of a triangle using Heron's formula
+```c
+#include <stdio.h>
+#include <math.h>
+
+int main()
+{
+    float a, b, c, s, area;
+    printf("Enter three sides of triangle: ");
+    scanf("%f %f %f", &a, &b, &c);
+    s = (a + b + c) / 2;
+    area = sqrt(s * (s - a) * (s - b) * (s - c));
+    printf("Area of triangle = %.2f\n", area);
+    return 0;
+}
+```[span_5](start_span)[span_5](end_span)
+
+---
+
+### iv) Distance travelled by an object
+```c
+#include <stdio.h>
+
+int main()
+{
+    float speed, time, distance;
+    printf("Enter speed: ");
+    scanf("%f", &speed);
+    printf("Enter time: ");
+    scanf("%f", &time);
+    distance = speed * time;
+    printf("Distance travelled = %.2f\n", distance);
+    return 0;
+}
+```[span_6](start_span)[span_6](end_span)
+
+---
+
+http://googleusercontent.com/lmdx_content/PCTAZUwMCAxZDvnUyYwujoFOXURUetabVJzHDmvJGIqhphKNpyYrlfLzVeCXPDInauARVJTKBwEAccEcNHjIXQowBusYWUKEVmVDYtHOncREzmgPDJVxpBQIoZKqyUGOUBKHqeNwjWiCMBYBVFzdyLZZUgoAuGaGxhfiDEyBpjpoiafQSfiAXVTXVBrZMiaMEqnMcEKayorCeFtmJqEinEpVfteuUkWYHyfeGexjLriwoPWIkjJrewupPAhIRjzMEEsbzJLBXAxxpldYzWRMrGDAOmVlJJKlSftwWxOIezRMKokhRPnjMkpHTSYavyLALHVhEbrrIjSfQvojthuliqFzdKXByoBcGLGCcbugpqupBHkiOabYcnaCHENLusEhPMKgRMyhMWDtbucFcWCihAdnoaHRnwDGKGHcesgT3723922
